@@ -31,11 +31,11 @@
   "license": "MIT",
   "dependencies": {
     "@actions/core": "^2.0.2",
-    "@actions/github": "^6.0.1",
-    "@actions/http-client": "^3.0.1",
+    "@actions/github": "^9.1.1",
+    "@actions/http-client": "^3.0.2",
     "@octokit/webhooks-types": "^7.6.1",
     "commander": "^14.0.2",
-    "dockerode": "^4.0.10",
+    "dockerode": "^5.0.1",
     "node-forge": "^1.4.0",
     "tar-stream": "^3.1.8"
   },
